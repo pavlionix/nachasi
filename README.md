@@ -21,9 +21,15 @@ A minimal macOS menu bar app that shows how much of the year has passed — as a
 
 ### Option A — Download
 
-Download `Nachasi.app` from the [latest release](https://github.com/pavlionix/nachasi/releases/latest), move it to `/Applications`, and open it.
+Download `Nachasi.zip` from the [latest release](https://github.com/pavlionix/nachasi/releases/latest), unzip, and move `Nachasi.app` to `/Applications`.
 
-> macOS may show a warning on first launch. Open **System Settings → Privacy & Security** and click **Open Anyway**.
+Because the app is not notarized, macOS will block it on first launch. To allow it, run:
+
+```bash
+xattr -cr /Applications/Nachasi.app
+```
+
+Then open the app normally.
 
 ### Option B — Build from source
 
